@@ -1,0 +1,8 @@
+
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0; 
+  background: rgb(244, 143, 222);
+  color: #000000; /* светлый текст на тёмном фоне */
+}

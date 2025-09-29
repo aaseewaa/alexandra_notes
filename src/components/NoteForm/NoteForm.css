@@ -1,0 +1,28 @@
+.note-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 10px;
+  max-width: 560px;  
+  margin: 0 auto 24px;
+  padding: 12px;
+  border: 1px solid aliceblue;
+  border-radius: 10px;
+}
+
+.note-form input,
+.note-form textarea {
+  padding: 8px;
+  border-radius: 6px;
+  background: #f1bcec;  
+  border: 1px solid wheat;
+}
+
+.note-form button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: black;
+  color: white;
+  cursor: pointer;
+}
